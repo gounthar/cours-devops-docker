@@ -1,11 +1,11 @@
 // Généré par scripts/gen_trivy_sample.py : ne pas modifier à la main.
 // Mis à jour par le workflow trivy-sample.yml, qui ouvre une PR.
 :trivy-image: python:3.11
-:trivy-target: python:3.11 (debian 13.7)
-:trivy-distro: Debian 13.7
-:trivy-total: 3863
-:trivy-total-line: Total: 3863 (UNKNOWN: 41, LOW: 1858, MEDIUM: 1495, HIGH: 453, CRITICAL: 16)
+:trivy-target: python:3.11 (debian 13.8)
+:trivy-distro: Debian 13.8
+:trivy-total: 3498
+:trivy-total-line: Total: 3498 (UNKNOWN: 1019, LOW: 1489, MEDIUM: 792, HIGH: 195, CRITICAL: 3)
 :trivy-slim-image: python:3.11-slim
-:trivy-slim-total: 166
+:trivy-slim-total: 229
 :trivy-version: 0.75.0
-:trivy-date: 2026-11-01
+:trivy-date: 2026-12-01
