@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Ajoutez des fichiers dans un dossier
 RUN mkdir /mon-dossier
