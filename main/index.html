@@ -2589,7 +2589,7 @@ ENTRYPOINT ["curl", "-L", "--connect-timeout", "60", \
 [...]&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;</code></pre></div></div></div></div></div></section><section id="entrypoint_cmd" class="columns" data-auto-animate><h2>ENTRYPOINT + CMD</h2><div class="slide-content"><div class="openblock column is-one-fifth"><div class="content"><div class="paragraph"><p>Une URL par défaut, toujours remplaçable.</p></div>
 <div class="paragraph fragment"><p><code>ENTRYPOINT</code> : la commande.</p></div>
 <div class="paragraph fragment"><p><code>CMD</code> : ses arguments par défaut.</p></div></div></div>
-<div class="openblock column is-half"><div class="content"><div class="listingblock"><div class="content"><pre class="highlightjs highlight"><code class="language-dockerfile hljs" data-noescape="true" data-lang="dockerfile">FROM alpine:3.24
+<div class="openblock column is-half"><div class="content"><div class="listingblock"><div class="content"><pre class="highlightjs highlight"><code class="language-dockerfile hljs" data-noescape="true" data-lang="dockerfile">FROM alpine:3.25
 LABEL maintainer="John Doe"
 RUN apk add --no-cache curl
 # Si vous utilisez le proxy de l'Université
