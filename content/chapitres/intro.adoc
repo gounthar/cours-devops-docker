@@ -431,7 +431,8 @@ Le logo `xcpng.svg` est déjà dans le dépôt, il sert dans `welcome.adoc`.
 
 [.column]
 --
-* Sur un hôte XCP-ng, ni bureau ni fenêtre{nbsp}: la machine ne montre qu'une console
+* Sur un hôte XCP-ng, ni bureau ni fenêtre{nbsp}: l'écran de la machine ne montre qu'une console
+* Depuis la 8.3, l'hôte sert aussi **XO Lite**, un client web léger pour un seul pool
 * L'administration passe par un outil **séparé**, qui parle à l'hôte par le réseau
 --
 
@@ -446,7 +447,11 @@ Le logo `xcpng.svg` est déjà dans le dépôt, il sert dans `welcome.adoc`.
 --
 Le point à faire passer n'est pas le produit, c'est la séparation : la machine qui exécute et l'outil qui commande ne sont pas au même endroit. Docker rejouera exactement ça au chapitre suivant, avec le démon d'un côté et le client `docker` de l'autre.
 
-Ne pas en faire une règle générale des type 1 : Proxmox VE et ESXi servent leur propre interface web depuis l'hôte. La console seule est le cas de XCP-ng, pas celui de toute la famille. C'est pour ça que la slide dit « sur un hôte XCP-ng » et pas « un hyperviseur de type 1 ».
+Ne pas dire qu'un hôte XCP-ng n'a « qu'une console » : c'est vrai de l'écran branché sur la machine, pas de ce qu'elle sert par le réseau. Depuis XCP-ng 8.3, chaque hôte sert XO Lite en HTTPS, à sa propre adresse, avec les identifiants de l'hôte (en général `root`). XO Lite gère un seul pool : création, démarrage et migration de VM. Sauvegardes, répartition de charge et gestion d'un parc restent le travail de Xen Orchestra. La séparation tient quand même : XO Lite est un client de l'API de l'hôte (XAPI) qui s'exécute dans le navigateur, l'hôte ne fait que lui servir ses fichiers.
+
+Sources, consultées le 2026-12-11 : https://docs.vates.tech/products/add-ons/xo-lite : « served directly by your XCP-ng host », « bundled by default in XCP-ng 8.3 », « Essential VM administration: creating, booting and migrating VMs », « log in with the host's credentials (usually root and the password chosen during installation) », « For orchestration at scale (backup, load balancing, warm migration and so on) use the full Xen Orchestra » ; https://docs.xcp-ng.org/management/manage-locally/xo-lite/ : « running directly from your browser », « XO Lite is merely an XAPI client ». Mesuré le 2026-12-11 sur un hôte XCP-ng 8.3.0 : `https://<adresse-de-l-hote>/` répond 200 avec le titre de page « XO Lite », et `rpm -q xo-lite` donne `xo-lite-0.27.0-1.xcpng8.3.noarch`. La connexion elle-même n'a pas été jouée.
+
+Ne pas en faire une règle générale des type 1 : Proxmox VE et ESXi servent aussi leur propre interface web depuis l'hôte. C'est pour ça que la slide dit « sur un hôte XCP-ng » et pas « un hyperviseur de type 1 ».
 
 Sur les instantanés tournants : ils restent sur le même stockage que la VM. Pratiques pour revenir en arrière vite, inutiles le jour où c'est la baie qui tombe. La nuance est à l'écran parce que confondre les deux est une erreur qu'on retrouve ensuite sur les volumes Docker.
 
