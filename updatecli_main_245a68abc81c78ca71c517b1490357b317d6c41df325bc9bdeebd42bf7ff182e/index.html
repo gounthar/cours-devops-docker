@@ -2632,7 +2632,7 @@ curl: (2) no URL specified</code></pre></div></div>
 ["/bin/sh","-c","curl -L [...]"]</code></pre></div></div>
 <div class="paragraph fragment"><p>Règle : forme exec pour <code>ENTRYPOINT</code> et <code>CMD</code>.</p></div></div></div>
 <aside class="notes"><div class="paragraph"><p>Dockerfile complet de <code>my-curl:shell</code> :</p></div>
-<div class="listingblock"><div class="content"><pre class="highlightjs highlight"><code class="language-dockerfile hljs" data-noescape="true" data-lang="dockerfile">FROM alpine:3.24
+<div class="listingblock"><div class="content"><pre class="highlightjs highlight"><code class="language-dockerfile hljs" data-noescape="true" data-lang="dockerfile">FROM alpine:3.25
 LABEL maintainer="John Doe"
 RUN apk add --no-cache curl
 # Forme shell : Docker lance /bin/sh -c "curl ..."
