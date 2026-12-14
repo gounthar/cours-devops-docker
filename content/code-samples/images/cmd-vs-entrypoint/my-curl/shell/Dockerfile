@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL maintainer="John Doe"
 RUN apk add --no-cache curl
 # Forme shell : Docker lance /bin/sh -c "curl ..."

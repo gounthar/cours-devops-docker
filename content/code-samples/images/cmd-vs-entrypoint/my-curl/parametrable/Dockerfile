@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL maintainer="John Doe"
 RUN apk add --no-cache curl
 # Si vous utilisez le proxy de l'Université
