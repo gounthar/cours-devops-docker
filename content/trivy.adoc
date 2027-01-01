@@ -3,9 +3,9 @@
 :trivy-image: python:3.11
 :trivy-target: python:3.11 (debian 13.8)
 :trivy-distro: Debian 13.8
-:trivy-total: 3498
-:trivy-total-line: Total: 3498 (UNKNOWN: 1019, LOW: 1489, MEDIUM: 792, HIGH: 195, CRITICAL: 3)
+:trivy-total: 4165
+:trivy-total-line: Total: 4165 (UNKNOWN: 533, LOW: 1544, MEDIUM: 1647, HIGH: 436, CRITICAL: 5)
 :trivy-slim-image: python:3.11-slim
-:trivy-slim-total: 229
+:trivy-slim-total: 255
 :trivy-version: 0.75.0
-:trivy-date: 2026-12-01
+:trivy-date: 2027-01-01
